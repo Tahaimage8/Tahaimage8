@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:244D3F,100:0F2027&height=220&section=header&text=Ibtasam%20Taha&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Enterprise%20Software%20Engineer%20%7C%20TypeScript%20%7C%20Applied%20AI&descSize=16&descAlignY=58"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:244D3F,100:0F2027&height=220&section=header&text=Ibtasam%20Taha&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%7C%20TypeScript%20%7C%20Applied%20AI&descSize=16&descAlignY=58"
     alt="Ibtasam Taha Header"
   />
 </p>
@@ -8,11 +8,11 @@
 <h1 align="center">Hi 👋, I'm Ibtasam Taha</h1>
 
 <h3 align="center">
-  Enterprise Software Engineer | TypeScript | Applied AI Aspirant
+  Full Stack Software Engineer | TypeScript | Applied AI
 </h3>
 
 <p align="center">
-  📍 Narayanganj, Dhaka, Bangladesh &nbsp; | &nbsp;
+  📍 Dhaka, Bangladesh &nbsp; | &nbsp;
   ✉️ tahaimage8@gmail.com
 </p>
 
@@ -23,13 +23,13 @@
       alt="GitHub"
     />
   </a>
-  <a href="https://www.linkedin.com/in/ibtesam-taha/">
+  <a href="https://www.linkedin.com/in/ibtasam-taha/">
     <img
       src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-  <a href="https://portfolio-ibtesam-taha.vercel.app/">
+  <a href="https://www.ibtesamtaha.codes/">
     <img
       src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"
       alt="Portfolio"
@@ -41,21 +41,21 @@
 
 ## 👨‍💻 About Me
 
-I am a **Software Engineer** specializing in building production-grade enterprise applications and AI-powered systems. I combine clean architecture with thoughtful engineering to craft fast, highly scalable, and intuitive digital solutions.
+I am a **Full Stack Software Engineer** specializing in building production-grade web applications, multi-tenant SaaS backends, and AI-powered systems. I combine clean architecture with thoughtful engineering to craft fast, highly scalable, and intuitive digital solutions.
 
-Through rigorous self-study and continuous R&D, I have developed a strong foundation in modern web architectures. My primary expertise lies in robust **TypeScript ecosystems (Node.js, Express, NestJS)** for scalable backends, paired with reliable data management using **PostgreSQL, MongoDB, and Prisma ORM**. 
+My primary expertise lies in the **TypeScript ecosystem (Next.js, React, Node.js, Express.js, NestJS)** paired with reliable data and caching layers using **PostgreSQL, Drizzle ORM, Redis, and MongoDB**.
 
-Currently pursuing a **Diploma in Computer Science & Technology**, my core focus is bridging the gap between high-concurrency software architecture and **Agentic AI**, preparing to integrate intelligent systems (LangChain, Vector Databases) into real-world SaaS platforms.
+Currently pursuing a **Diploma in Computer Science & Technology**, I focus on bridging scalable backend architecture with **Applied AI** — building RAG pipelines, LangGraph multi-agent workflows, tool-calling systems, and `pgvector` semantic search into real-world full-stack applications.
 
 ---
 
-## 🎯 Current Focus & R&D
+## 🎯 Core Engineering Focus
 
-- 💻 **Enterprise Backends:** Architecting highly scalable microservices and APIs using **TypeScript, NestJS, and PostgreSQL**.
-- 🏢 **SaaS Architecture:** Designing multi-tenant isolation, Role-Based Access Control (RBAC), and robust authentication flows.
-- 🤖 **Applied AI:** Self-teaching the integration of Large Language Models (LLMs), **LangChain, RAG systems, and Vector Databases**.
-- ☁️ **DevOps & Cloud:** Containerizing applications with **Docker** and exploring deployments on **AWS and Nginx**.
-- ⚡ **Frontend Excellence:** Crafting responsive, high-performance interfaces using **Next.js App Router, React, and Tailwind CSS**.
+- 💻 **Scalable Backends:** Architecting modular REST APIs and microservices using **TypeScript, Node.js, Express.js, NestJS, Zod, and PostgreSQL**.
+- 🏢 **SaaS Architecture:** Designing multi-tenant workspace isolation, Role-Based Access Control (RBAC), and JWT + refresh token rotation flows.
+- 🤖 **Applied AI & Agents:** Building **LLM, LangChain, LangGraph, RAG, Multi-Agent Systems, Tool Calling, Embeddings, AI Guardrails, and MCP** integrations.
+- ☁️ **DevOps & Cloud:** Containerizing multi-service apps with **Docker & Docker Compose**, configuring **Nginx**, and automating **CI/CD with GitHub Actions** on **AWS (EC2, S3) & VPS**.
+- ⚡ **Frontend Excellence:** Crafting responsive, high-performance interfaces using **Next.js (App Router, Server Actions), React, TanStack Query & Table, shadcn/ui, and Tailwind CSS**.
 
 ---
 
@@ -63,22 +63,25 @@ Currently pursuing a **Diploma in Computer Science & Technology**, my core focus
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,react,nextjs,tailwind,mongodb,postgres,prisma,docker,nginx,aws,git,github,vscode"
+    src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,react,nextjs,tailwind,mongodb,postgres,redis,docker,nginx,aws,git,github,vscode"
     alt="Ibtasam Taha Technology Stack"
   />
 </p>
 
-### ⚙️ Backend & Systems
-**TypeScript, Node.js, Express.js, NestJS, REST APIs, Microservices, Authentication, RBAC**
+### ⚙️ Backend & Architecture
+**TypeScript, Node.js, Express.js, NestJS, REST APIs, Zod Validation, JWT & RBAC, Multi-Tenant SaaS, Better Auth, Swagger / OpenAPI**
 
-### 🗄️ Database Engineering
-**PostgreSQL, MongoDB, Prisma ORM, Drizzle ORM, Relational Data Modeling**
+### 🗄️ Database & Caching
+**PostgreSQL, Drizzle ORM, Redis, SQL, MongoDB, pgvector**
+
+### 🤖 Applied AI
+**LangChain, LangGraph, RAG Systems, Multi-Agent Systems, Tool Calling, Vector Databases, Embeddings, AI Guardrails, Prompt Engineering, MCP, OpenAI API**
 
 ### 🎨 Frontend Engineering
-**Next.js (App Router), React.js, Tailwind CSS, Framer Motion, Server Components**
+**Next.js (App Router & Server Actions), React, Tailwind CSS, shadcn/ui, TanStack Query, TanStack Table, React Hook Form, Recharts, Framer Motion**
 
-### ☁️ DevOps & Cloud
-**Docker, Containerization, Nginx, AWS, Vercel, Git, GitHub Actions**
+### ☁️ DevOps, Cloud & Testing
+**Docker, Docker Compose, Nginx, AWS (EC2, S3, IAM), GitHub Actions, CI/CD, VPS Deployment, Vitest, Supertest, Vercel, Git**
 
 ---
 
@@ -86,8 +89,8 @@ Currently pursuing a **Diploma in Computer Science & Technology**, my core focus
 
 ### 🍽️ DineSpot | Full Stack Restaurant Platform
 A comprehensive restaurant discovery and reservation platform featuring role-based dashboards, protected workflows, and complete data management.
-* **Stack:** TypeScript, Next.js, Node.js, Express, MongoDB, Tailwind CSS
-* [Live Demo](https://dine-spot-client.vercel.app/) | [Client Repo](https://github.com/Tahaimage8/DineSpot-client) | [Server Repo](https://github.com/Tahaimage8/DineSpot-server)
+* **Stack:** TypeScript, Next.js, Node.js, Express, MongoDB, Better Auth, Tailwind CSS
+* [Live Demo](https://dine-spot-client-chi.vercel.app/) | [Client Repo](https://github.com/Tahaimage8/DineSpot-client) | [Server Repo](https://github.com/Tahaimage8/DineSpot-server)
 
 ### 💼 Rolebix | Role-Based Career Marketplace
 A modern career platform where job seekers discover opportunities, recruiters manage listings, and admins moderate payments.
@@ -96,33 +99,13 @@ A modern career platform where job seekers discover opportunities, recruiters ma
 
 ### 🩸 RaktaNex | Blood Donation Platform
 A platform connecting donors, volunteers, and administrators to streamline blood request fulfillment and fundraising.
-* **Stack:** Next.js, React, Node.js, MongoDB, Stripe
+* **Stack:** Next.js, React, Node.js, MongoDB, Stripe, Better Auth
 * [Live Demo](https://raktanex-client.vercel.app/) | [Client Repo](https://github.com/Tahaimage8/raktanex-client) | [Server Repo](https://github.com/Tahaimage8/raktanex-server)
 
 ### 🏟️ SportNest | Venue Booking System
 Sports facility booking platform where users explore time slots and facility owners manage venues securely.
 * **Stack:** Next.js, Node.js, Express, MongoDB
 * [Live Demo](https://sportnest-client-psi.vercel.app/) | [Client Repo](https://github.com/Tahaimage8/sportnest-client) | [Server Repo](https://github.com/Tahaimage8/sportnest-server)
-
----
-
-## 🚀 2026-2027: Enterprise & AI-Powered Engineering
-
-I am currently transitioning into higher-level engineering through independent study. My active roadmap includes:
-
-**1. Scalable System Architecture**
-* Mastering **NestJS** for robust backend infrastructure.
-* Implementing Multi-tenant architectures for SaaS products.
-* Advanced ORM patterns with PostgreSQL and Drizzle.
-
-**2. Applied AI & LLM Integration**
-* Building RAG (Retrieval-Augmented Generation) pipelines.
-* Utilizing **LangChain** and Agentic AI workflows.
-* Integrating Vector Databases for semantic search.
-
-**3. DevOps & Containerization**
-* Perfecting **Docker** for local development and production.
-* CI/CD automation and AWS deployment strategies.
 
 ---
 
@@ -144,17 +127,17 @@ I am currently transitioning into higher-level engineering through independent s
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ibtesam-taha/">
+  <a href="https://www.linkedin.com/in/ibtasam-taha/">
     <img src="https://img.shields.io/badge/LinkedIn-Ibtasam%20Taha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
   </a>
   <a href="mailto:tahaimage8@gmail.com">
     <img src="https://img.shields.io/badge/Email-tahaimage8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ibtasam Taha" />
   </a>
-  <a href="https://portfolio-ibtesam-taha.vercel.app/">
+  <a href="https://www.ibtesamtaha.codes/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
 </p>
 
 <h3 align="center">
-  Building scalable software today and preparing intelligent systems for tomorrow 🚀
+  Engineering scalable full-stack software and intelligent AI systems 🚀
 </h3>
